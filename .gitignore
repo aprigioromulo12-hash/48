@@ -1,0 +1,5 @@
+.env
+.noct_cache/
+__pycache__/
+build/
+.gradle/
